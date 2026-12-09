@@ -1,0 +1,14 @@
+# Supplied client data and derived files: keep local, do not publish.
+README.txt
+customers.csv
+email-thread.txt
+ops-policy.pdf
+predictions.csv
+products.csv
+sample_submission.csv
+test_unlabelled.csv
+train.csv
+
+# Local Python artifacts.
+__pycache__/
+.venv/
